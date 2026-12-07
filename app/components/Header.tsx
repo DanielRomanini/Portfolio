@@ -6,6 +6,7 @@ const navItems = [
   { href: "/", label: "Home" },
   { href: "/experience", label: "Experience" },
   { href: "/extracurriculars", label: "Extracurriculars" },
+  { href: "/portfolio", label: "Portfolio" },
 ];
 
 export default function Header() {
